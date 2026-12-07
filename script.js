@@ -1,10 +1,206 @@
-const copy={
-en:{navWork:"Work",navServices:"Services",navAbout:"About",eyebrow:"WEBSITES · LANDING PAGES · AUTOMATION",heroTitle:"Digital experiences built to turn attention into action.",heroCopy:"I create responsive websites, conversion-focused landing pages and practical automation workflows for small businesses and service providers.",seeWork:"See selected work",fiverr:"View Fiverr profile",languages:"English · Spanish · Portuguese",remote:"Remote collaboration",demoNote:"Transparent demo portfolio",focus:"Current focus",focusText:"Fast, clear digital solutions for businesses that need a stronger online presence.",cases:"selected cases",langs:"languages",goal:"goal: more qualified leads",selectedWork:"SELECTED WORK",workTitle:"Three focused examples of how I approach digital problems.",workIntro:"These are portfolio demonstration projects created to show real delivery capability. No external clients, fabricated metrics or fake results are claimed.",case1Tag:"LOCAL BUSINESS LANDING PAGE",case1Intro:"A clean, responsive landing page concept for a local air-conditioning business, designed around fast contact and clear service presentation.",case1a:"Responsive desktop and mobile layout",case1b:"Prominent quote and WhatsApp calls to action",case1c:"Service cards and clear information hierarchy",case1d:"Demo form validation and transparent portfolio labeling",case2Tag:"MULTILINGUAL BUSINESS WEBSITE",case2Intro:"A single-site multilingual concept for a cleaning company, built to serve English, Spanish and Portuguese visitors from one responsive interface.",case2a:"Visible EN / ES / PT language selector",case2b:"WhatsApp contact and quote form",case2c:"Service-focused structure for home, office and deep cleaning",case2d:"Responsive layout designed for local-service conversion",case3Tag:"LEAD QUALIFICATION & AUTOMATION CONCEPT",case3Intro:"A demonstrative lead-flow interface that captures lead context, applies transparent rule-based scoring and suggests the next action.",case3a:"Lead capture and qualification interface",case3b:"Priority scoring based on service, budget and urgency",case3c:"Clear path to CRM, email, Sheets, webhooks or n8n integrations",case3d:"Current prototype uses local rules; no external AI model is falsely claimed",servicesEyebrow:"SERVICES",servicesTitle:"What I can build for your business.",svc1:"Landing Pages",svc1p:"Responsive pages with clear structure, calls to action, WhatsApp and forms.",svc2:"Small Business Websites",svc2p:"Professional websites focused on clarity, trust and easy contact.",svc3:"Automation & AI Integrations",svc3p:"Lead routing, webhooks, CRM, n8n, Sheets, email and AI APIs when useful.",svc4:"Digital Support Materials",svc4p:"Presentations, e-books and visual materials that support the main digital strategy.",aboutEyebrow:"ABOUT",aboutText:"I work with practical digital solutions for small businesses and service providers. My process combines research, structure, design, implementation, review and testing, using modern tools and AI-assisted workflows where they improve efficiency.",aboutHonesty:"This portfolio focuses on demonstrated delivery capability. Demo projects are identified as demos, and I do not claim fabricated clients, testimonials or business results.",contactFiverr:"Contact me on Fiverr",footer:"Websites · Landing Pages · Automation"},
-es:{navWork:"Proyectos",navServices:"Servicios",navAbout:"Sobre mí",eyebrow:"SITIOS · LANDING PAGES · AUTOMATIZACIÓN",heroTitle:"Experiencias digitales creadas para convertir atención en acción.",heroCopy:"Creo sitios responsivos, landing pages enfocadas en conversión y flujos prácticos de automatización para pequeños negocios y profesionales.",seeWork:"Ver proyectos",fiverr:"Ver perfil en Fiverr",languages:"Inglés · Español · Portugués",remote:"Colaboración remota",demoNote:"Portafolio demo transparente",focus:"Enfoque actual",focusText:"Soluciones digitales rápidas y claras para negocios que necesitan una presencia online más fuerte.",cases:"casos seleccionados",langs:"idiomas",goal:"objetivo: leads más calificados",selectedWork:"PROYECTOS SELECCIONADOS",workTitle:"Tres ejemplos concretos de cómo abordo problemas digitales.",workIntro:"Son proyectos demostrativos creados para mostrar capacidad real de entrega. No se atribuyen clientes externos, métricas inventadas ni resultados falsos.",case1Tag:"LANDING PAGE PARA NEGOCIO LOCAL",case1Intro:"Concepto de landing page limpia y responsiva para una empresa local de climatización, orientada al contacto rápido y a presentar servicios con claridad.",case1a:"Diseño responsivo en escritorio y móvil",case1b:"Llamados visibles para presupuesto y WhatsApp",case1c:"Tarjetas de servicios y jerarquía clara",case1d:"Validación demo de formulario y etiquetado transparente",case2Tag:"SITIO EMPRESARIAL MULTILINGÜE",case2Intro:"Concepto de sitio único y multilingüe para una empresa de limpieza, pensado para visitantes en inglés, español y portugués.",case2a:"Selector visible EN / ES / PT",case2b:"Contacto por WhatsApp y formulario de presupuesto",case2c:"Estructura por servicios de hogar, oficina y limpieza profunda",case2d:"Diseño responsivo para conversión local",case3Tag:"CONCEPTO DE CALIFICACIÓN Y AUTOMATIZACIÓN",case3Intro:"Interfaz demostrativa que capta contexto del lead, aplica una puntuación transparente por reglas y recomienda el próximo paso.",case3a:"Interfaz de captura y calificación de leads",case3b:"Prioridad según servicio, presupuesto y urgencia",case3c:"Ruta clara hacia CRM, email, Sheets, webhooks o n8n",case3d:"El prototipo actual usa reglas locales; no se afirma falsamente usar un modelo externo de IA",servicesEyebrow:"SERVICIOS",servicesTitle:"Qué puedo construir para tu negocio.",svc1:"Landing Pages",svc1p:"Páginas responsivas con estructura clara, llamadas a la acción, WhatsApp y formularios.",svc2:"Sitios para pequeños negocios",svc2p:"Sitios profesionales enfocados en claridad, confianza y contacto fácil.",svc3:"Automatización e integraciones con IA",svc3p:"Ruteo de leads, webhooks, CRM, n8n, Sheets, email y APIs de IA cuando aportan valor.",svc4:"Materiales digitales de apoyo",svc4p:"Presentaciones, e-books y materiales visuales que acompañan la estrategia digital.",aboutEyebrow:"SOBRE MÍ",aboutText:"Trabajo con soluciones digitales prácticas para pequeños negocios y profesionales. Mi proceso combina investigación, estructura, diseño, implementación, revisión y pruebas, usando herramientas modernas y flujos asistidos por IA cuando mejoran la eficiencia.",aboutHonesty:"Este portafolio se centra en capacidad demostrada de entrega. Los proyectos demo están identificados como tales y no atribuyo clientes, testimonios ni resultados inventados.",contactFiverr:"Contactarme en Fiverr",footer:"Sitios · Landing Pages · Automatización"},
-pt:{navWork:"Projetos",navServices:"Serviços",navAbout:"Sobre",eyebrow:"SITES · LANDING PAGES · AUTOMAÇÃO",heroTitle:"Experiências digitais criadas para transformar atenção em ação.",heroCopy:"Crio sites responsivos, landing pages focadas em conversão e fluxos práticos de automação para pequenos negócios e prestadores de serviço.",seeWork:"Ver projetos",fiverr:"Ver perfil no Fiverr",languages:"Inglês · Espanhol · Português",remote:"Colaboração remota",demoNote:"Portfólio demo transparente",focus:"Foco atual",focusText:"Soluções digitais rápidas e claras para negócios que precisam de uma presença online mais forte.",cases:"cases selecionados",langs:"idiomas",goal:"objetivo: leads mais qualificados",selectedWork:"PROJETOS SELECIONADOS",workTitle:"Três exemplos focados de como abordo problemas digitais.",workIntro:"São projetos demonstrativos criados para mostrar capacidade real de entrega. Não são atribuídos clientes externos, métricas inventadas ou resultados falsos.",case1Tag:"LANDING PAGE PARA NEGÓCIO LOCAL",case1Intro:"Conceito de landing page limpa e responsiva para uma empresa local de ar-condicionado, pensado para contato rápido e apresentação clara dos serviços.",case1a:"Layout responsivo para desktop e celular",case1b:"Chamadas visíveis para orçamento e WhatsApp",case1c:"Cards de serviços e hierarquia de informação clara",case1d:"Validação demonstrativa de formulário e identificação transparente de portfólio",case2Tag:"SITE EMPRESARIAL MULTILÍNGUE",case2Intro:"Conceito de site único e multilíngue para uma empresa de limpeza, preparado para visitantes em inglês, espanhol e português.",case2a:"Seletor visível EN / ES / PT",case2b:"Contato por WhatsApp e formulário de orçamento",case2c:"Estrutura de serviços para casa, escritório e limpeza profunda",case2d:"Layout responsivo voltado à conversão local",case3Tag:"CONCEITO DE QUALIFICAÇÃO E AUTOMAÇÃO",case3Intro:"Interface demonstrativa que capta o contexto do lead, aplica pontuação transparente por regras e sugere a próxima ação.",case3a:"Interface de captação e qualificação de leads",case3b:"Prioridade com base em serviço, orçamento e urgência",case3c:"Caminho claro para CRM, email, Sheets, webhooks ou n8n",case3d:"O protótipo atual usa regras locais; não afirma falsamente usar um modelo externo de IA",servicesEyebrow:"SERVIÇOS",servicesTitle:"O que posso construir para o seu negócio.",svc1:"Landing Pages",svc1p:"Páginas responsivas com estrutura clara, chamadas para ação, WhatsApp e formulários.",svc2:"Sites para pequenos negócios",svc2p:"Sites profissionais focados em clareza, confiança e contato fácil.",svc3:"Automação e integrações com IA",svc3p:"Roteamento de leads, webhooks, CRM, n8n, Sheets, email e APIs de IA quando fizer sentido.",svc4:"Materiais digitais de apoio",svc4p:"Apresentações, e-books e materiais visuais que apoiam a estratégia digital principal.",aboutEyebrow:"SOBRE",aboutText:"Trabalho com soluções digitais práticas para pequenos negócios e prestadores de serviço. Meu processo combina pesquisa, estrutura, design, implementação, revisão e testes, usando ferramentas modernas e fluxos assistidos por IA quando aumentam a eficiência.",aboutHonesty:"Este portfólio foca em capacidade demonstrada de entrega. Projetos demo são identificados como tal, e eu não atribuo clientes, depoimentos ou resultados inventados.",contactFiverr:"Falar comigo no Fiverr",footer:"Sites · Landing Pages · Automação"}};
-Object.assign(copy.en, {"seeLiveDemos":"Explore website demos","requestQuote":"Request a quote on Fiverr","liveDemoEyebrow":"INTERACTIVE PORTFOLIO","liveDemoTitle":"Explore four website demos.","liveDemoIntro":"Original conceptual projects for four industries, not client commissions. Open each website to explore the design and interactions.","demoSalon":"BEAUTY","demoSalonDesc":"Beauty studio website concept.","openSalon":"Open Luna Atelier","demoClinic":"HEALTH","demoClinicDesc":"Clinic website concept.","openClinic":"Open NOVA Salud","demoGarage":"AUTOMOTIVE","demoGarageDesc":"Auto workshop website concept.","openGarage":"Open Torque Lab","demoAcai":"FOOD","demoAcaiDesc":"Açaí and ice cream shop website concept.","openAcai":"Open ROXO"});
-Object.assign(copy.pt, {"seeLiveDemos":"Explorar demos de sites","requestQuote":"Solicitar orçamento no Fiverr","liveDemoEyebrow":"PORTFÓLIO INTERATIVO","liveDemoTitle":"Explore quatro demos de sites.","liveDemoIntro":"Projetos conceituais originais para quatro setores, não encomendas de clientes. Abra cada site para conhecer o design e as interações.","demoSalon":"BELEZA","demoSalonDesc":"Conceito de site para salão de beleza.","openSalon":"Abrir Luna Atelier","demoClinic":"SAÚDE","demoClinicDesc":"Conceito de site para clínica.","openClinic":"Abrir NOVA Salud","demoGarage":"AUTOMOTIVO","demoGarageDesc":"Conceito de site para oficina.","openGarage":"Abrir Torque Lab","demoAcai":"ALIMENTAÇÃO","demoAcaiDesc":"Conceito de site para loja de açaí e sorvetes.","openAcai":"Abrir ROXO"});
-Object.assign(copy.es, {"seeLiveDemos":"Explorar demos de sitios","requestQuote":"Solicitar presupuesto en Fiverr","liveDemoEyebrow":"PORTAFOLIO INTERACTIVO","liveDemoTitle":"Explora cuatro demos de sitios web.","liveDemoIntro":"Proyectos conceptuales originales para cuatro sectores, no encargos de clientes. Abre cada sitio para explorar el diseño y las interacciones.","demoSalon":"BELLEZA","demoSalonDesc":"Concepto de sitio para salón de belleza.","openSalon":"Abrir Luna Atelier","demoClinic":"SALUD","demoClinicDesc":"Concepto de sitio para clínica.","openClinic":"Abrir NOVA Salud","demoGarage":"AUTOMOTOR","demoGarageDesc":"Concepto de sitio para taller mecánico.","openGarage":"Abrir Torque Lab","demoAcai":"ALIMENTACIÓN","demoAcaiDesc":"Concepto de sitio para tienda de açaí y helados.","openAcai":"Abrir ROXO"});
-function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(copy[lang][k])el.textContent=copy[lang][k]});document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));localStorage.setItem("portfolioLang",lang)}
-document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
-setLang(localStorage.getItem("portfolioLang")||"en");
+/* AUR Web Studio — accessible i18n, mobile navigation & client brief */
+(() => {
+  "use strict";
+  const translations = {
+    pt: {
+      skip:"Ir para o conteúdo",
+      navWork:"Projetos", navServices:"Serviços", navProcess:"Processo",navAbout:"Sobre",navContact:"Começar um projeto ↗",
+      heroEyebrow:"DESIGN E DESENVOLVIMENTO INDEPENDENTE", heroTitle1:"Uma primeira",heroTitle2:"impressão marcante.",heroTitle3:"Um site melhor.",
+      heroLead:"Crio sites com identidade para pequenos negócios — claros em qualquer tela, fáceis de navegar e pensados para ajudar as pessoas a dar o próximo passo.",
+      seeProjects:"Explorar os projetos",discussProject:"Conversar sobre um projeto",heroDemos:"DEMOS REAIS PARA EXPLORAR",heroLanguages:"IDIOMAS · EN / ES / PT",
+      heroVisualLabel:"Pensado para negócios reais, apresentado com projetos conceituais transparentes.",
+      ribbon1:"DESIGN COM PROPÓSITO",ribbon2:"RESPONSIVO DESDE O INÍCIO",ribbon3:"FEITO PARA PESSOAS",ribbon4:"TRABALHO CRIATIVO INDEPENDENTE",
+      workEyebrow:"01 / PROJETOS SELECIONADOS",workSideNote:"ABRA CADA SITE PARA EXPLORAR",workTitle1:"Quatro projetos.",workTitle2:"Quatro universos distintos.",
+      workIntro:"Não são apenas imagens bonitas. São conceitos de sites funcionais que mostram diferentes negócios, públicos e formas de criar uma primeira impressão.",
+      salonCategory:"BELEZA E ESTILO DE VIDA",salonDesc:"Uma experiência expressiva de salão de beleza, com visual elegante e um caminho claro até a reserva.",
+      clinicCategory:"SAÚDE E BEM-ESTAR",clinicDesc:"Um site de clínica acolhedor, com informações claras, identidade segura e navegação simples.",
+      garageCategory:"SERVIÇOS AUTOMOTIVOS",garageDesc:"Uma experiência de oficina com presença forte que simplifica os serviços e conduz ao próximo passo.",
+      acaiCategory:"ALIMENTAÇÃO E VAREJO",acaiDesc:"Um conceito divertido de alimentação que une apresentação envolvente e montagem interativa de pedidos.",
+      viewDemo:"Abrir demo interativa",demoDisclosure:"São projetos demonstrativos criados de forma independente, e não trabalhos encomendados por clientes. Cada prévia leva a um conceito funcional.",
+      servicesEyebrow:"02 / COMO POSSO AJUDAR",servicesSide:"BOM DESIGN É DESIGN CLARO",servicesTitle1:"Menos ruído.",servicesTitle2:"Mais conexão.",
+      servicesIntro:"Seja uma landing page focada ou um site completo para seu negócio, o objetivo é o mesmo: facilitar para que as pessoas entendam seu trabalho e entrem em contato.",
+      service1Title:"Landing pages",service1Desc:"Uma página focada em uma oferta clara, com bom visual e um caminho simples para contato.",
+      service2Title:"Sites empresariais",service2Desc:"Uma presença digital profissional com as páginas e informações que seus clientes realmente precisam.",
+      service3Title:"Redesign de sites",service3Desc:"Melhore a estrutura, a aparência e a experiência no celular de um site desatualizado.",
+      servicesFoot:"Experiência multilíngue · Implementação responsiva · Escopo definido",servicesCta:"Vamos conversar sobre o seu",
+      processEyebrow:"03 / COMO FUNCIONA",processSide:"MENOS ACHISMO, MAIS INTENÇÃO",processTitle1:"Passos simples.",processTitle2:"Execução cuidadosa.",
+      processIntro:"Uma forma direta de trabalhar, orientada pelas necessidades do seu negócio e pelo resultado que você procura.",
+      step1Title:"Entender",step1Desc:"Alinhamos público, objetivos, conteúdo e escopo antes de tomar decisões.",
+      step2Title:"Desenhar",step2Desc:"Definimos uma direção visual e uma estrutura de páginas adequadas à marca.",
+      step3Title:"Construir",step3Desc:"Implementação responsiva, navegação real e interações práticas.",
+      step4Title:"Revisar",step4Desc:"Conferimos detalhes, ajustamos o necessário e combinamos a entrega final.",
+      briefEyebrow:"UM BOM PONTO DE PARTIDA",briefTitle1:"Não sabe bem",briefTitle2:"o que precisa?",briefLead:"Escolha o tipo de projeto que imagina. Vou preparar um resumo inicial que você pode usar ao conversarmos.",
+      briefQuestion:"Qual opção combina com seu projeto?",choiceLanding:"Landing page",choiceBusiness:"Site empresarial",choiceRedesign:"Redesign",
+      briefSummaryLabel:"SEU PONTO DE PARTIDA",copyBrief:"Copiar resumo do projeto",briefFiverr:"Continuar no Fiverr",
+      aboutArtLabel:"INDEPENDENTE POR ESCOLHA",aboutEyebrow:"04 / QUEM ESTÁ POR TRÁS",aboutTitle1:"Estúdio pequeno.",aboutTitle2:"Atenção total.",
+      aboutText:"Sou Bruno Carvalho. Crio sites e experiências digitais úteis para pequenos negócios e profissionais independentes. Me importo com a aparência, com a facilidade de uso e com a capacidade do site de ajudar as pessoas a avançar.",
+      aboutText2:"Meu processo combina pesquisa, design, desenvolvimento e revisão cuidadosa — com escopo claro e comunicação transparente.",
+      aboutLanguages:"Trabalho em inglês, espanhol e português",
+      closingEyebrow:"VAMOS CRIAR ALGO ÚTIL",closingTitle1:"Seu próximo site",closingTitle2:"começa com uma conversa.",
+      closingText:"Conte o que você quer construir e vamos encontrar uma abordagem adequada aos seus objetivos e ao escopo.",
+      closingCta:"Conversar sobre seu projeto no Fiverr",
+      footerNote:"Estúdio web independente · Projetos conceituais apresentados com transparência",backTop:"Voltar ao topo ↑"
+    },
+    es: {
+      skip:"Ir al contenido",
+      navWork:"Proyectos",navServices:"Servicios",navProcess:"Proceso",navAbout:"Sobre mí",navContact:"Empezar un proyecto ↗",
+      heroEyebrow:"DISEÑO Y DESARROLLO INDEPENDIENTE",heroTitle1:"Una mejor",heroTitle2:"primera impresión.",heroTitle3:"Una web más útil.",
+      heroLead:"Diseño y desarrollo sitios web con personalidad para pequeños negocios: claros en cada pantalla, fáciles de navegar y pensados para que las personas den el siguiente paso.",
+      seeProjects:"Explorar proyectos",discussProject:"Hablar de un proyecto",heroDemos:"DEMOS REALES PARA EXPLORAR",heroLanguages:"IDIOMAS · EN / ES / PT",
+      heroVisualLabel:"Hechos para negocios reales y presentados mediante conceptos transparentes.",
+      ribbon1:"DISEÑO CON PROPÓSITO",ribbon2:"RESPONSIVE DESDE EL INICIO",ribbon3:"HECHO PARA PERSONAS",ribbon4:"TRABAJO CREATIVO INDEPENDIENTE",
+      workEyebrow:"01 / CONCEPTOS SELECCIONADOS",workSideNote:"ABRE CADA SITIO PARA EXPLORAR",workTitle1:"Cuatro proyectos.",workTitle2:"Cuatro mundos distintos.",
+      workIntro:"No son solo imágenes bonitas. Son conceptos web funcionales creados para explorar distintos negocios, audiencias y maneras de causar una buena primera impresión.",
+      salonCategory:"BELLEZA Y ESTILO DE VIDA",salonDesc:"Una experiencia expresiva para un salón de belleza, con estética elegante y un camino claro hacia la reserva.",
+      clinicCategory:"SALUD Y BIENESTAR",clinicDesc:"Una web de clínica acogedora, con información clara, un diseño que transmite confianza y navegación sencilla.",
+      garageCategory:"SERVICIOS AUTOMOTRICES",garageDesc:"Una experiencia de taller con carácter que simplifica los servicios y conduce al siguiente paso.",
+      acaiCategory:"COMIDA Y COMERCIO",acaiDesc:"Un concepto gastronómico divertido que une narrativa enérgica y configuración interactiva de pedidos.",
+      viewDemo:"Abrir demo interactiva",demoDisclosure:"Son proyectos de demostración creados de forma independiente, no encargos de clientes. Cada vista previa lleva a un concepto funcional.",
+      servicesEyebrow:"02 / CÓMO PUEDO AYUDAR",servicesSide:"EL BUEN DISEÑO ES CLARO",servicesTitle1:"Menos ruido.",servicesTitle2:"Más conexión.",
+      servicesIntro:"Ya sea una landing page enfocada o una web completa, el objetivo es el mismo: ayudar a las personas a comprender tu negocio y dar el siguiente paso.",
+      service1Title:"Landing pages",service1Desc:"Una página enfocada en una oferta clara, con buen diseño y un camino sencillo hacia el contacto.",
+      service2Title:"Sitios empresariales",service2Desc:"Una presencia digital profesional con las páginas y la información que tus clientes necesitan.",
+      service3Title:"Rediseño de sitios",service3Desc:"Mejora la estructura, el aspecto y la experiencia móvil de una web que quedó anticuada.",
+      servicesFoot:"Experiencia multilingüe · Implementación responsive · Alcance definido",servicesCta:"Hablemos del tuyo",
+      processEyebrow:"03 / EL PROCESO",processSide:"MENOS SUPOSICIONES, MÁS INTENCIÓN",processTitle1:"Pasos sencillos.",processTitle2:"Ejecución cuidadosa.",
+      processIntro:"Una manera directa de trabajar, orientada a tu negocio y al resultado que necesitas.",
+      step1Title:"Entender",step1Desc:"Aclaramos público, objetivos, contenido y alcance antes de decidir.",
+      step2Title:"Diseñar",step2Desc:"Definimos una dirección visual y una estructura adecuadas a la marca.",
+      step3Title:"Construir",step3Desc:"Implementación responsive, navegación real e interacciones prácticas.",
+      step4Title:"Revisar",step4Desc:"Comprobamos los detalles, ajustamos lo necesario y acordamos la entrega final.",
+      briefEyebrow:"UN BUEN PUNTO DE PARTIDA",briefTitle1:"¿Todavía no sabes",briefTitle2:"qué necesitas?",briefLead:"Elige el tipo de proyecto que tienes en mente. Prepararé un resumen inicial que puedes utilizar al hablar conmigo.",
+      briefQuestion:"¿Qué se parece más a tu proyecto?",choiceLanding:"Landing page",choiceBusiness:"Web empresarial",choiceRedesign:"Rediseño",
+      briefSummaryLabel:"TU PUNTO DE PARTIDA",copyBrief:"Copiar resumen del proyecto",briefFiverr:"Continuar en Fiverr",
+      aboutArtLabel:"INDEPENDIENTE POR ELECCIÓN",aboutEyebrow:"04 / DETRÁS DEL TRABAJO",aboutTitle1:"Estudio pequeño.",aboutTitle2:"Atención total.",
+      aboutText:"Soy Bruno Carvalho. Creo sitios web y experiencias digitales prácticas para pequeñas empresas y profesionales independientes. Me importa cómo se ve una web, cómo se usa y si ayuda a las personas a avanzar.",
+      aboutText2:"Mi proceso combina investigación, diseño, desarrollo y revisión cuidadosa, con alcance claro y comunicación transparente.",
+      aboutLanguages:"Trabajo en inglés, español y portugués",
+      closingEyebrow:"HAGAMOS ALGO ÚTIL",closingTitle1:"Tu próximo sitio",closingTitle2:"comienza conversando.",
+      closingText:"Cuéntame qué quieres construir y encontremos un enfoque que encaje con tus objetivos y el alcance.",
+      closingCta:"Hablar de tu proyecto en Fiverr",
+      footerNote:"Estudio web independiente · Conceptos presentados con transparencia",backTop:"Volver arriba ↑"
+    }
+  };
+  const briefContent = {
+    en: {
+      landing:"A focused page that presents one service or offer and guides visitors toward a clear next step.",
+      business:"A professional website with the essential pages, information and contact paths for your business.",
+      redesign:"An improvement of an existing website's structure, visual clarity and experience on mobile.",
+      copied:"Project brief copied. You can paste it into a Fiverr message.",
+      failed:"Automatic copying was blocked. The full brief is selected below for you to copy.",
+      outline:"Hello! I'm interested in a {type} for my business. Industry: [industry]. Main goal: [goal]. Content/pages available: [details]. Please let me know what you would recommend, the scope, timeline, and a quote."
+    },
+    pt: {
+      landing:"Uma página focada que apresenta um serviço ou oferta e conduz o visitante a um próximo passo claro.",
+      business:"Um site profissional com páginas essenciais, informações úteis e caminhos para entrar em contato.",
+      redesign:"Melhoria da estrutura, da clareza visual e da experiência mobile de um site existente.",
+      copied:"Resumo copiado. Você pode colá-lo em uma mensagem no Fiverr.",
+      failed:"A cópia automática foi bloqueada. O texto completo está selecionado abaixo para você copiar.",
+      outline:"Olá! Tenho interesse em {type} para meu negócio. Segmento: [segmento]. Principal objetivo: [objetivo]. Conteúdo/páginas disponíveis: [detalhes]. Gostaria de saber sua recomendação, escopo, prazo e orçamento."
+    },
+    es: {
+      landing:"Una página enfocada que presenta un servicio u oferta y conduce a un siguiente paso claro.",
+      business:"Una web profesional con páginas esenciales, información útil y vías de contacto.",
+      redesign:"Mejora de la estructura, claridad visual y experiencia móvil de una web existente.",
+      copied:"Resumen copiado. Puedes pegarlo en un mensaje de Fiverr.",
+      failed:"Se bloqueó la copia automática. El texto completo está seleccionado abajo para que lo copies.",
+      outline:"¡Hola! Me interesa {type} para mi negocio. Sector: [sector]. Objetivo principal: [objetivo]. Contenido/páginas disponibles: [detalles]. Quisiera saber tu recomendación, alcance, plazo y presupuesto."
+    }
+  };
+  const originalEnglish = {};
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (!(key in originalEnglish)) originalEnglish[key] = el.textContent;
+  });
+  let activeLang = "en";
+  let activeBrief = "landing";
+  const safeStorage = {
+    get(key){try{return localStorage.getItem(key)}catch{return null}},
+    set(key,value){try{localStorage.setItem(key,value)}catch{}}
+  };
+  function briefLabel(type) {
+    const map = {landing:"choiceLanding",business:"choiceBusiness",redesign:"choiceRedesign"};
+    return activeLang === "en" ? originalEnglish[map[type]] : translations[activeLang][map[type]];
+  }
+  function updateBrief() {
+    const description = document.getElementById("brief-description");
+    if (description) description.textContent = briefContent[activeLang][activeBrief];
+    document.querySelectorAll("[data-brief]").forEach(btn => {
+      const selected = btn.dataset.brief === activeBrief;
+      btn.classList.toggle("is-selected",selected);
+      btn.setAttribute("aria-pressed",String(selected));
+    });
+    const status = document.getElementById("copy-status");
+    if (status) status.textContent = "";
+    const manual = document.getElementById("manual-brief");
+    if (manual) {manual.hidden = true; manual.value = "";}
+  }
+  function setLanguage(lang) {
+    if (!["en","es","pt"].includes(lang)) lang = "en";
+    activeLang = lang;
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      const value = lang === "en" ? originalEnglish[key] : translations[lang][key];
+      if (typeof value === "string") el.textContent = value;
+    });
+    document.querySelectorAll("[data-lang]").forEach(btn => {
+      const selected = btn.dataset.lang === lang;
+      btn.setAttribute("aria-pressed",String(selected));
+      btn.classList.toggle("is-active",selected);
+    });
+    const titles={en:"Bruno Carvalho — Independent Web Studio",pt:"Bruno Carvalho — Estúdio Web Independente",es:"Bruno Carvalho — Estudio Web Independiente"};
+    document.title = titles[lang];
+    safeStorage.set("aurPortfolioLang",lang);
+    updateBrief();
+  }
+  const browserLang = (navigator.language || "en").toLowerCase();
+  const initialLang = safeStorage.get("aurPortfolioLang") ||
+    (browserLang.startsWith("pt")?"pt":browserLang.startsWith("es")?"es":"en");
+  document.querySelectorAll("[data-lang]").forEach(btn => btn.addEventListener("click",() => setLanguage(btn.dataset.lang)));
+  document.querySelectorAll("[data-brief]").forEach(btn => btn.addEventListener("click",() => {
+    activeBrief = btn.dataset.brief; updateBrief();
+  }));
+  const menuButton = document.querySelector(".menu-toggle");
+  const menu = document.getElementById("primary-nav");
+  function closeMenu() {
+    menu.classList.remove("is-open");
+    menuButton.setAttribute("aria-expanded","false");
+    menuButton.setAttribute("aria-label", activeLang === "pt" ? "Abrir navegação" : activeLang === "es" ? "Abrir navegación" : "Open navigation");
+  }
+  menuButton.addEventListener("click",() => {
+    const next = menuButton.getAttribute("aria-expanded") !== "true";
+    menu.classList.toggle("is-open",next);
+    menuButton.setAttribute("aria-expanded",String(next));
+    menuButton.setAttribute("aria-label",next?(activeLang==="pt"?"Fechar navegação":activeLang==="es"?"Cerrar navegación":"Close navigation"):(activeLang==="pt"?"Abrir navegação":activeLang==="es"?"Abrir navegación":"Open navigation"));
+  });
+  menu.querySelectorAll("a").forEach(link => link.addEventListener("click",closeMenu));
+  document.addEventListener("keydown",event => {
+    if (event.key === "Escape" && menu.classList.contains("is-open")) {
+      closeMenu();menuButton.focus();
+    }
+  });
+  window.matchMedia("(min-width: 941px)").addEventListener("change",event => {if(event.matches)closeMenu()});
+
+  async function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {await navigator.clipboard.writeText(text);return true;} catch {}
+    }
+    const area=document.createElement("textarea");
+    area.value=text;area.setAttribute("readonly","");area.style.position="fixed";area.style.left="-9999px";
+    document.body.appendChild(area);area.select();
+    let ok=false;
+    try{ok=document.execCommand("copy");}catch{}
+    area.remove();return ok;
+  }
+  document.getElementById("copy-brief").addEventListener("click",async () => {
+    const message=briefContent[activeLang].outline.replace("{type}",briefLabel(activeBrief).toLowerCase());
+    const ok=await copyText(message);
+    document.getElementById("copy-status").textContent=ok?briefContent[activeLang].copied:briefContent[activeLang].failed;
+    const manual = document.getElementById("manual-brief");
+    manual.hidden = ok;
+    manual.value = ok ? "" : message;
+    if (!ok) {manual.focus(); manual.select();}
+  });
+  setLanguage(initialLang);
+})();
