@@ -1,0 +1,21 @@
+/* FORNO 48 - compact editorial hero, masonry oven stage. */
+body main:has(#builder){max-width:1600px;margin-inline:auto;padding-top:clamp(20px,3vw,48px)}
+.oven-hero.hero:has(.food-photo){min-height:0;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(24px,4.5vw,72px);padding-block:clamp(12px,2vw,32px);align-items:center;perspective:none}
+.oven-hero.hero:has(.food-photo) h1{font-size:clamp(62px,8.1vw,130px);line-height:.91;letter-spacing:-.055em;margin:18px 0 24px}
+.oven-hero.hero:has(.food-photo) p{font-size:clamp(18px,1.65vw,24px);margin:0 0 24px}
+.oven-hero .cta{min-height:48px;font-weight:650}
+.oven-hero.hero:has(.food-photo) .oven-visual{min-width:0;position:relative;margin:0;border-radius:10px;background:#281b15;box-shadow:0 15px 35px #5d321b25;transform:none!important;overflow:hidden;transition:none}
+.oven-stage{position:relative;aspect-ratio:1.35;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 75%,#75432e 0%,#482c20 42%,#241a15 79%);padding:5.2% 7% 6%;display:grid;place-items:stretch}
+.oven-stage::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.38;background:repeating-linear-gradient(0deg,transparent 0 35px,#150e0a 36px 38px),repeating-linear-gradient(90deg,transparent 0 81px,#150e0a 82px 84px);pointer-events:none}
+.oven-arch{position:relative;display:flex;flex-direction:column;min-width:0;padding:5.3% 6% 0;border-radius:49% 49% 5px 5px / 58% 58% 5px 5px;background:repeating-conic-gradient(from -89deg at 50% 77%,#6c3c27 0deg 13deg,#382018 13deg 14.4deg,#b07950 14.4deg 27deg,#392118 27deg 28.5deg);box-shadow:inset 0 1px 2px #e8aa6c80,0 6px 18px #10080590}
+.oven-mouth{flex:1;min-height:0;position:relative;overflow:hidden;border-radius:49% 49% 3px 3px / 57% 57% 3px 3px;background:radial-gradient(ellipse at 28% 80%,#e46e29 0,#6d2e17 27%,#21110d 63%,#0f0b09 100%);box-shadow:inset 0 14px 28px #000a,inset 0 0 14px #000}
+.oven-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 27% 78%,#ffb45955 0,transparent 52%),radial-gradient(ellipse at 76% 43%,#bc562324 0,transparent 50%)}
+.oven-hero.hero:has(.food-photo) .oven-mouth img{position:absolute;left:0;bottom:0;width:100%;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;display:block;mask-image:linear-gradient(to bottom,transparent 0%,#000 22%);transform:none!important;transition:none!important}
+.oven-hearth{height:5.5%;min-height:8px;margin-inline:-7%;border-radius:2px;background:linear-gradient(#a47250,#60402e 45%,#2a1a12 48%,#4f3121);box-shadow:0 5px 9px #150c08}
+.oven-mark{position:absolute;top:3%;left:4%;font-size:clamp(9px,.9vw,12px);font-weight:800;letter-spacing:.19em;color:#e1b68e}
+.oven-hero .oven-visual figcaption{position:static;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#a82b22;color:#fff5e6;padding:13px 18px;font-size:clamp(9px,.8vw,12px);font-weight:700;letter-spacing:.13em}
+.oven-hero+.section-intro{margin-top:clamp(48px,6vw,85px)}
+@media(max-width:900px){.oven-hero.hero:has(.food-photo){gap:24px}.oven-hero.hero:has(.food-photo) h1{font-size:clamp(56px,8vw,88px)}}
+@media(max-width:720px){.oven-hero.hero:has(.food-photo){grid-template-columns:minmax(0,1fr);gap:24px;padding-block:4px 12px}.oven-hero.hero:has(.food-photo) h1{font-size:clamp(57px,13vw,90px);margin:14px 0 18px}.oven-hero.hero:has(.food-photo) p{font-size:18px;margin-bottom:18px}.oven-hero.hero:has(.food-photo) .oven-visual{margin:0}.oven-stage{aspect-ratio:1.42}.oven-hero .oven-visual figcaption{padding:12px;font-size:9px}.oven-hero+.section-intro{margin-top:44px}}
+@media(prefers-reduced-motion:no-preference){.oven-glow{animation:oven-breathe 5s ease-in-out infinite alternate}@keyframes oven-breathe{from{opacity:.65}to{opacity:1}}}
+@media(prefers-reduced-motion:reduce){.oven-glow{animation:none!important}}

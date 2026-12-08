@@ -68,3 +68,6 @@ html,body{max-width:100%;overflow-x:hidden}img{max-width:100%;height:auto}.btn,.
   footer{padding-left:14px;padding-right:14px}
   .demo-toast{width:calc(100vw - 28px);max-width:calc(100vw - 28px)}
 }
+
+/* AUR responsive review 20261208 */
+@media(max-width:920px){.hero,.builder-ui{grid-template-columns:minmax(0,1fr)}.hero-copy,.hero-art,.builder-controls,.preview{min-width:0;max-width:100%}.hero h1{font-size:clamp(36px,11.3vw,88px);overflow-wrap:normal;word-break:normal;line-height:.92}.hero-art{overflow:hidden}.hero-copy .actions{max-width:100%}}@media(max-width:600px){.hero h1{font-size:clamp(32px,11.3vw,66px);letter-spacing:-.055em}.hero-art{min-height:clamp(300px,100vw,390px)}.nav-order{min-height:44px;display:inline-flex;align-items:center}}

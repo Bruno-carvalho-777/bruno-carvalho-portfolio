@@ -3,6 +3,9 @@
   "use strict";
   const translations = {
     pt: {
+      viewerLabel:"PROJETOS SELECIONADOS",viewerConcept:"CONCEITO INTERATIVO",route1:"Sua ideia",route2:"Um plano claro",route3:"Um site funcional",routeCta:"Monte o resumo do seu projeto",
+      cap_salon:"Galeria e reservas",cap_clinic:"Busca de especialidades",cap_garage:"Simulação de orçamento",cap_acai:"Montador de pedidos",cap_pizza:"13 sabores · Entrega · Carrinho",cap_restaurant:"16 produtos · Cardápio · Reservas",
+      pizzaCategory:"PIZZARIA ARTESANAL",pizzaDesc:"Monte sua pizza, escolha bebidas e combos e simule um pedido com entrega.",restaurantCategory:"RESTAURANTE",restaurantDesc:"Cardápio digital com 16 produtos, filtros, pedidos e simulação de reservas.",
       skip:"Ir para o conteúdo",
       navWork:"Projetos", navServices:"Serviços", navProcess:"Processo",navAbout:"Sobre",navContact:"Começar um projeto ↗",
       heroEyebrow:"DESIGN E DESENVOLVIMENTO INDEPENDENTE", heroTitle1:"Uma primeira",heroTitle2:"impressão marcante.",heroTitle3:"Um site melhor.",
@@ -10,7 +13,7 @@
       seeProjects:"Explorar os projetos",discussProject:"Conversar sobre um projeto",heroDemos:"DEMOS REAIS PARA EXPLORAR",heroLanguages:"IDIOMAS · EN / ES / PT",
       heroVisualLabel:"Pensado para negócios reais, apresentado com projetos conceituais transparentes.",
       ribbon1:"DESIGN COM PROPÓSITO",ribbon2:"RESPONSIVO DESDE O INÍCIO",ribbon3:"FEITO PARA PESSOAS",ribbon4:"TRABALHO CRIATIVO INDEPENDENTE",
-      workEyebrow:"01 / PROJETOS SELECIONADOS",workSideNote:"ABRA CADA SITE PARA EXPLORAR",workTitle1:"Quatro projetos.",workTitle2:"Quatro universos distintos.",
+      workEyebrow:"01 / PROJETOS SELECIONADOS",workSideNote:"ABRA CADA SITE PARA EXPLORAR",workTitle1:"Seis projetos.",workTitle2:"Seis universos distintos.",
       workIntro:"Não são apenas imagens bonitas. São conceitos de sites funcionais que mostram diferentes negócios, públicos e formas de criar uma primeira impressão.",
       salonCategory:"BELEZA E ESTILO DE VIDA",salonDesc:"Uma experiência expressiva de salão de beleza, com visual elegante e um caminho claro até a reserva.",
       clinicCategory:"SAÚDE E BEM-ESTAR",clinicDesc:"Um site de clínica acolhedor, com informações claras, identidade segura e navegação simples.",
@@ -42,6 +45,9 @@
       footerNote:"Estúdio web independente · Projetos conceituais apresentados com transparência",backTop:"Voltar ao topo ↑"
     },
     es: {
+      viewerLabel:"PROYECTOS SELECCIONADOS",viewerConcept:"CONCEPTO INTERACTIVO",route1:"Tu idea",route2:"Un plan claro",route3:"Una web funcional",routeCta:"Prepara el resumen de tu proyecto",
+      cap_salon:"Galería y reservas",cap_clinic:"Selector de especialidades",cap_garage:"Simulación de presupuesto",cap_acai:"Configurador de pedidos",cap_pizza:"13 sabores · Entrega · Carrito",cap_restaurant:"16 productos · Carta · Reservas",
+      pizzaCategory:"PIZZERIA ARTESANAL",pizzaDesc:"Personaliza tu pizza, elige bebidas y combos y simula un pedido a domicilio.",restaurantCategory:"RESTAURANTE",restaurantDesc:"Carta digital con 16 productos, filtros, pedidos y simulación de reservas.",
       skip:"Ir al contenido",
       navWork:"Proyectos",navServices:"Servicios",navProcess:"Proceso",navAbout:"Sobre mí",navContact:"Empezar un proyecto ↗",
       heroEyebrow:"DISEÑO Y DESARROLLO INDEPENDIENTE",heroTitle1:"Una mejor",heroTitle2:"primera impresión.",heroTitle3:"Una web más útil.",
@@ -49,7 +55,7 @@
       seeProjects:"Explorar proyectos",discussProject:"Hablar de un proyecto",heroDemos:"DEMOS REALES PARA EXPLORAR",heroLanguages:"IDIOMAS · EN / ES / PT",
       heroVisualLabel:"Hechos para negocios reales y presentados mediante conceptos transparentes.",
       ribbon1:"DISEÑO CON PROPÓSITO",ribbon2:"RESPONSIVE DESDE EL INICIO",ribbon3:"HECHO PARA PERSONAS",ribbon4:"TRABAJO CREATIVO INDEPENDIENTE",
-      workEyebrow:"01 / CONCEPTOS SELECCIONADOS",workSideNote:"ABRE CADA SITIO PARA EXPLORAR",workTitle1:"Cuatro proyectos.",workTitle2:"Cuatro mundos distintos.",
+      workEyebrow:"01 / CONCEPTOS SELECCIONADOS",workSideNote:"ABRE CADA SITIO PARA EXPLORAR",workTitle1:"Seis proyectos.",workTitle2:"Seis mundos distintos.",
       workIntro:"No son solo imágenes bonitas. Son conceptos web funcionales creados para explorar distintos negocios, audiencias y maneras de causar una buena primera impresión.",
       salonCategory:"BELLEZA Y ESTILO DE VIDA",salonDesc:"Una experiencia expresiva para un salón de belleza, con estética elegante y un camino claro hacia la reserva.",
       clinicCategory:"SALUD Y BIENESTAR",clinicDesc:"Una web de clínica acogedora, con información clara, un diseño que transmite confianza y navegación sencilla.",
@@ -91,6 +97,7 @@
       outline:"Hello! I'm interested in a {type} for my business. Industry: [industry]. Main goal: [goal]. Content/pages available: [details]. Please let me know what you would recommend, the scope, timeline, and a quote."
     },
     pt: {
+      pizzaCategory:"PIZZARIA ARTESANAL",pizzaDesc:"Monte sua pizza com sabores, tamanhos e adicionais, em um fluxo de pedido interativo.",restaurantCategory:"RESTAURANTE",restaurantDesc:"Cardapio digital, carrinho e simulacao de reservas em uma experiencia gastronomica.",
       landing:"Uma página focada que apresenta um serviço ou oferta e conduz o visitante a um próximo passo claro.",
       business:"Um site profissional com páginas essenciais, informações úteis e caminhos para entrar em contato.",
       redesign:"Melhoria da estrutura, da clareza visual e da experiência mobile de um site existente.",
@@ -99,6 +106,7 @@
       outline:"Olá! Tenho interesse em {type} para meu negócio. Segmento: [segmento]. Principal objetivo: [objetivo]. Conteúdo/páginas disponíveis: [detalhes]. Gostaria de saber sua recomendação, escopo, prazo e orçamento."
     },
     es: {
+      pizzaCategory:"PIZZERIA ARTESANAL",pizzaDesc:"Personaliza sabores, tamanos y extras en un flujo interactivo de pedidos.",restaurantCategory:"RESTAURANTE",restaurantDesc:"Carta digital, carrito y simulacion de reservas en una experiencia gastronomica.",
       landing:"Una página enfocada que presenta un servicio u oferta y conduce a un siguiente paso claro.",
       business:"Una web profesional con páginas esenciales, información útil y vías de contacto.",
       redesign:"Mejora de la estructura, claridad visual y experiencia móvil de una web existente.",
@@ -151,6 +159,8 @@
     });
     const titles={en:"Bruno Carvalho — Independent Web Studio",pt:"Bruno Carvalho — Estúdio Web Independente",es:"Bruno Carvalho — Estudio Web Independiente"};
     document.title = titles[lang];
+    const viewerLabels={en:["Previous project","Next project","Select project","Interactive project showcase"],pt:["Projeto anterior","Próximo projeto","Selecionar projeto","Vitrine interativa de projetos"],es:["Proyecto anterior","Siguiente proyecto","Seleccionar proyecto","Galería interactiva de proyectos"]};
+    [document.getElementById("viewer-prev"),document.getElementById("viewer-next"),document.querySelector(".viewer-thumbs"),document.querySelector(".studio-viewer")].forEach((el,i)=>{if(el)el.setAttribute("aria-label",viewerLabels[lang][i]);});
     safeStorage.set("aurPortfolioLang",lang);
     updateBrief();
   }
@@ -204,3 +214,5 @@
   });
   setLanguage(initialLang);
 })();
+/* Manual, accessible project showcase; no autoplay. */
+(()=>{const buttons=[...document.querySelectorAll('[data-showcase]')],image=document.getElementById('viewer-image'),link=document.getElementById('viewer-link'),name=document.getElementById('viewer-name'),count=document.getElementById('viewer-count');if(!buttons.length)return;const projects=[["NOVA Salud","clinica"],["FORNO 48","pizza"],["BRASA","restaurante"],["Luna Atelier","salon"],["Torque Lab","oficina"],["ROXO","acai"]];let active=0;function select(i){active=(i+projects.length)%projects.length;const [title,dir]=projects[active];image.src='assets/project-'+dir+'.webp';image.alt=title+' website concept';link.href='demos/'+dir+'/index.html';name.textContent=title;count.textContent=String(active+1).padStart(2,'0')+' / 06';buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===active)));if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&image.animate)image.animate([{opacity:.72,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:230,easing:'ease-out'});}buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));document.getElementById('viewer-prev').addEventListener('click',()=>select(active-1));document.getElementById('viewer-next').addEventListener('click',()=>select(active+1));})();
